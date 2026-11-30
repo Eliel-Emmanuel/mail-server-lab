@@ -79,7 +79,7 @@ Chaque composant a été installé **à la main, paramètre par paramètre**, av
 
 | Étape | Contenu | Page |
 | --- | --- | --- |
-| 0 | Cahier des charges v1.1 | [cahier-des-charges](docs/cahier-des-charges.md) |
+| 0 | Cahier des charges v1.2 | [cahier-des-charges](docs/cahier-des-charges.md) |
 | 1 | Architecture, chemin d'un e-mail | [00-architecture](docs/00-architecture.md) |
 | 2 | VM, réseau, SSH par clé, pare-feu | [etape-02](docs/etape-02-vm.md) |
 | 3 | DNS local (dnsmasq) | [etape-03](docs/etape-03-dns.md) |
@@ -126,4 +126,4 @@ HP EliteBook 840 G8 (Intel Core i5 11e génération, 8 Go de RAM), Windows, Virt
 
 ## Auteur
 
-**Apovo Emmanuel Eliel** — ingénieur administrateur systèmes cloud, Master 1 Systèmes, Réseaux et Cloud.
+**Apovo Emmanuel Eliel** — administrateur systèmes & réseaux, Master 2 IRT, option Systèmes, Réseaux & Cloud (ESGIS).
