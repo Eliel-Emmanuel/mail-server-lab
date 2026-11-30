@@ -13,6 +13,8 @@ id_rsa
 id_ecdsa
 id_ed25519
 *.ppk
+# Coffre et variables locales
+.vault_pass
 # Fichier des boîtes Dovecot (hashs)
 users
 .env
